@@ -1,0 +1,13 @@
+pvporcupine
+pyaudio
+whisper
+pyttsx3
+vosk
+gtts
+speech_recognition
+psutil
+pyautogui
+requests
+pyinstaller
+openai>=1.0.0
+sk-proj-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
